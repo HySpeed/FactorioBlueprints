@@ -29,7 +29,7 @@
 * Base 1 Add-Ons v261112
 * Base 1[signal-plus] Equipment: add-on v261029
 * Base 1[signal-plus] Y&P Sci: add-on v261112
-* Base 1[signal-plus][item=cliff-explosives]: add-on v261029
+* Base 1[signal-plus][cliff-explosives]: add-on v261029
 * Modules: Basic vWIP
 * Modules: Upgraded vWIP
 * Modules: Beaconed v261031
